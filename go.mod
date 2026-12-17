@@ -3,7 +3,7 @@ module github.com/fireflycore/go-redis
 go 1.27.3
 
 require (
-	github.com/fireflycore/go-utils v0.3.9
+	github.com/fireflycore/go-utils v0.3.10
 	github.com/redis/go-redis/v9 v9.17.0
 )
 
